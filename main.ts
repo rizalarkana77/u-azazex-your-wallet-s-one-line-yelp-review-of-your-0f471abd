@@ -8,7 +8,7 @@ import { join } from "node:path";
 const review =
   "★☆☆☆☆ I was there for the 2 a.m. $58 inflatable kayak, " +
   "the meditation app unopened since spring, and every $0.11 " +
-  "round-up he calls 'building wealth.' Send help.";
+  "round-up he calls 'building wealth.' Would not be carried again.";
 
 const length = [...review].length;
 if (length < 1 || length > 199) {
