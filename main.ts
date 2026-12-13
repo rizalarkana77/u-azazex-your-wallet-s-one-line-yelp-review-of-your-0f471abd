@@ -1,7 +1,7 @@
 // Your Wallet's One-Line Yelp Review of Your Spending.
 // The wallet was there for all of it: the 2 a.m. impulse buy, the
 // subscription unopened since spring, and the round-ups its owner
-// calls building wealth. One star. Send help.
+// calls building wealth. One star; would not be carried again.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
